@@ -1,0 +1,797 @@
+{
+  "uniqueGeneratedPhotographs": 85,
+  "files": [
+    {
+      "path": "/images/appliances/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 162256,
+      "sha256": "d62bd6412b97a02efa17a7a2750409b0059582187c5f5dd3aebff9837a4eec58",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/appliances/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 143186,
+      "sha256": "ae0323bbe4900e45488c8c411c3fbbf59c27d639752909d21176f9ac15e657f3",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/appliances/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 154530,
+      "sha256": "794b52d82a57a1f8a0c024ddd66808abe13144290d9392141e365fb596e9edcd",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/appliances/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 152868,
+      "sha256": "37001b53bab854be8cc4145b197f338db2a2f7397b04e50d41bf277bc524e4e4",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/appliances/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 163670,
+      "sha256": "aff5523831e120d80f7da90d68f64c3f470aa6a3177e7149e2102767acf1723d",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bathrooms/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 223246,
+      "sha256": "8c593bfbc581de0d6123364494bf0d8705a8c2cb112806d6dbda933fc9219f70",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bathrooms/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 161060,
+      "sha256": "3e9c1a94ad500e0ae196527e131fd9834e79d4ef20b8e4dfbd55349849d6d454",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bathrooms/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 154078,
+      "sha256": "21dfe226a472b9a31fe8cecf1f119ee70787108cbc61cf5c11e519a464b308cf",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bathrooms/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 156894,
+      "sha256": "291638a4dd7c1fb2af1e573e8f747df5368d9d208298e48d6bb9fa61a383d340",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bathrooms/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 186120,
+      "sha256": "6a3f01f90e3cb4d118ed5d0fa54bdb34c179cc342a083d91ed49743631ae3197",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bedrooms/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 212526,
+      "sha256": "3ced678509af0be1694d0e7ff9a11747c0449ef17219e3df29df6e8cce5fff18",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bedrooms/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 133546,
+      "sha256": "ff642ef7ec6ab42815965212d40dc880f6b7baffa2ae42d236652d63cfdb1381",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bedrooms/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 183272,
+      "sha256": "26ad45410a2a3024b7ab7521585ccece21964b1fb2c6c73b0d3780c7fe7f2e51",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bedrooms/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 196148,
+      "sha256": "730fb97711274e076f31582d8060a4c190c3cd27f37536430d731793702a1a46",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/bedrooms/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 244852,
+      "sha256": "ecb953f0050401e52f2aeb18d24ee05dd971be61664d9865e67f3c7f66acdabc",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/beds/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 198732,
+      "sha256": "93c1a0c0a676b9102c2e84b4300b31144b81feb6140af7b74ceb9e8fb74a1ae5",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/beds/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 173490,
+      "sha256": "fd9874757cc975ddacd68aac558307e53fb4721f1d07042aa584000a5b16cd8f",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/beds/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 171618,
+      "sha256": "b65768a1fa73fd5b16859ed5307d0d07a479d8af25c2f3ee6f4772c05b41d117",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/beds/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 222966,
+      "sha256": "9d96a847ac8c0c5ae5059be97337c21bc48873588b5037d073c9b872c0d2a477",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/beds/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 229972,
+      "sha256": "37b4ecbb32035c3083482c9f4cec18ed9f6dbd26cb333e2a750d10c6b4a75973",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/categories/appliances.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 162256,
+      "sha256": "d62bd6412b97a02efa17a7a2750409b0059582187c5f5dd3aebff9837a4eec58",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/bathrooms.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 223246,
+      "sha256": "8c593bfbc581de0d6123364494bf0d8705a8c2cb112806d6dbda933fc9219f70",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/bedrooms.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 212526,
+      "sha256": "3ced678509af0be1694d0e7ff9a11747c0449ef17219e3df29df6e8cce5fff18",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/beds.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 198732,
+      "sha256": "93c1a0c0a676b9102c2e84b4300b31144b81feb6140af7b74ceb9e8fb74a1ae5",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/decoration.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 84778,
+      "sha256": "0fa35ded80a80e2cc96ac1d76bf3308a601d6c633deefc0089d1444924f40063",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/dining.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 218626,
+      "sha256": "00e046843deedae09c1df0959461e3844d4453225da2e5ecdf5217ea3cd08a5a",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/kitchens.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 152022,
+      "sha256": "fda7418846706ad5432ea61825a3c30de0d3945dad63ae22578e5d2052c54893",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/lighting.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 139130,
+      "sha256": "9d0ec2659ca218d77061a3e2bc22b6798ba738c522453a8156354cf273ef4f80",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/living-rooms.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 178894,
+      "sha256": "31f96943e8a969fa5cdb9f4613f71954625500ced99ae6c3a922c6f99e5105d7",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/offices.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 173842,
+      "sha256": "fe90e495d20035e77354be72ebea0360ee4a28325d5893bafc789ccdfc0dd0c0",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/outdoor.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 262838,
+      "sha256": "1eed1bbea0318c62ca7584a6017de5d54006fd74546997d6a1319e8ff7512abf",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/sofas.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 270070,
+      "sha256": "f0cfe5f563da2e9b5b089881729081afb3b161fb83473bb63d337b8972f1b192",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/tv-consoles.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 151510,
+      "sha256": "6f96695a585262eef93526bb49eaaca54a0e4d9f008d69f1a37966a103dbd568",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/categories/wardrobes.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 169256,
+      "sha256": "fb4c73d89bb8687d5f4126a964344ff9d69749a5c4d40f2068ea775f7ce212fb",
+      "originalGeneratedScene": false
+    },
+    {
+      "path": "/images/decoration/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 84778,
+      "sha256": "0fa35ded80a80e2cc96ac1d76bf3308a601d6c633deefc0089d1444924f40063",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/decoration/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 184912,
+      "sha256": "f537f596e888b1812baea6655eb7bb68e0f6135effbd566e08728ac56615865c",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/decoration/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 164424,
+      "sha256": "9942d2b271b031564ce0c212256c449ff048b332861a8970ee6007b3b35870bd",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/decoration/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 209266,
+      "sha256": "6e5db7ab9cf47ec0109eed349af87e3e6f87fe6d0b0ceece6217f6045f1635a3",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/decoration/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 154002,
+      "sha256": "1c741d777d7e02ba15aa7e274062e65c13431df306f3cfb0aaebf9cc853d898b",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/dining/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 218626,
+      "sha256": "00e046843deedae09c1df0959461e3844d4453225da2e5ecdf5217ea3cd08a5a",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/dining/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 233428,
+      "sha256": "c1904c3702fe075ba83b7a90d5cbc461cd8a07c495ec193094e2983faeb2f9a6",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/dining/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 203468,
+      "sha256": "736a5b55fc03616e8d606909b3f25d4913c12c65b59a881c4db3b8bf75dcb9af",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/dining/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 214690,
+      "sha256": "156f2272285364179e3f1ddc101e5497d2ed1510f9d0b8441cde18e9e9c5d313",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/dining/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 262024,
+      "sha256": "5075257256c2ed048d18eb7b7491573104b577bc1a31c7b14cac884b77b39f8a",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/hero/bedroom.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 290468,
+      "sha256": "cbfe04a10194ed088fc8f5e64682a3eae76bc45556a2707dc60834e56212bd20",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/hero/furniture.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 237970,
+      "sha256": "763acd586f80e66a2bed8152bc45aa5470829fd14b15d493e57a8c26684d37d0",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/hero/hospitality.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 348594,
+      "sha256": "11262af492b2b8759809dd5328bb09b11443b2dc19348589d6013abfe0bf3b6a",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/hero/kitchen.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 249412,
+      "sha256": "79aafa113a8b793dbeda37617a8ca7f8612246ad4300d9006dcff51e84c9ac47",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/hero/living.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 342400,
+      "sha256": "ec11e43fc22ec8be90d3ab1afa83d48ba1ff98b9700c3f64166e6441be4a1aa8",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/kitchens/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 152022,
+      "sha256": "fda7418846706ad5432ea61825a3c30de0d3945dad63ae22578e5d2052c54893",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/kitchens/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 150302,
+      "sha256": "b598201f74d0378ae757d0d29d568d6f0b91f4c31906b411d5b8b738237bd6cc",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/kitchens/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 190382,
+      "sha256": "380c8228cab596a54f4846f796cc0d3b0f5869b6b348307e3757b184afc01b8d",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/kitchens/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 161956,
+      "sha256": "e49f2bd44a2f260db0074cee1dfa106d59499296e8a4e1590bb34e02dbbcc987",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/kitchens/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 154304,
+      "sha256": "dee3a1d993a0457ab369ed5f1bb8855161db68a0ee0502a5ca157682b7f424c6",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/lighting/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 139130,
+      "sha256": "9d0ec2659ca218d77061a3e2bc22b6798ba738c522453a8156354cf273ef4f80",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/lighting/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 170712,
+      "sha256": "bf6cb88bfa07f1f66f483173256e01e62c07f367ad0f9caf6b5f7046881897c7",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/lighting/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 147944,
+      "sha256": "fbde30e5a5e891c57117ef575b87710c4cd9a3cf82cfdfc1a75278b2f3abc943",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/lighting/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 195376,
+      "sha256": "4bf2afe2bff3b3c9d61c5e196406801b726b85110ceaca4ea2345b42511f5c19",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/lighting/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 142368,
+      "sha256": "187b2267f50643582af19deb6f940ab55323cf73293e4d11ea4c0b38cac495c3",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/living-rooms/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 178894,
+      "sha256": "31f96943e8a969fa5cdb9f4613f71954625500ced99ae6c3a922c6f99e5105d7",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/living-rooms/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 219716,
+      "sha256": "1c89f65d61fd6ce29768c0b1fb1cd75d992e1e0026142e6a076ded4c04ff6bff",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/living-rooms/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 197720,
+      "sha256": "5cc5e92d91eda7c9ee7cb8b660636abeafa43b1d27a39c4ea08e3ee4ecbae3f6",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/living-rooms/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 225776,
+      "sha256": "e0fb738bd0386a005db406cef42e3a0f0c39caeb276892dc33992f4930173f74",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/living-rooms/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 225798,
+      "sha256": "125ed1990f4fd8ee2fb71c415ac6919a64431b2924865766003b2f14fde16f8b",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/offices/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 173842,
+      "sha256": "fe90e495d20035e77354be72ebea0360ee4a28325d5893bafc789ccdfc0dd0c0",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/offices/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 231092,
+      "sha256": "119ca43519dc5635a188ed7d53586c26eb0b8f46e9efe670d332d7704ebaaca1",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/offices/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 217188,
+      "sha256": "df93358e347849ea9ea39f11942cf34c7ee27296298c05db07fed68c091665ac",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/offices/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 183998,
+      "sha256": "d4ccd13ded9310af03ba63807b9553e443d77791165ba76d13ec381551fe93ae",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/offices/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 179696,
+      "sha256": "51514416ea1248acf8817e3a2b5789d011e573c97423f0eee9df44913017bc98",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/outdoor/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 262838,
+      "sha256": "1eed1bbea0318c62ca7584a6017de5d54006fd74546997d6a1319e8ff7512abf",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/outdoor/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 311330,
+      "sha256": "61a8041dabc3c236d8f08b9b2f019e2b3de0a6cece3288dd4f967a3df8f87ed6",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/outdoor/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 253244,
+      "sha256": "8ca96bda81747b8bb8661445a89e8a49fdca37ad29a766465cdd6f323f18d998",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/outdoor/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 262582,
+      "sha256": "d896e46dd561a669cc0ef42e8257261c98cdec425a64bae6e21ce5ff7fb30522",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/outdoor/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 355000,
+      "sha256": "1468bb0e06bc284215dd768e67cc6e3326cefa65b517c5766a0116b66e82edbd",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/sofas/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 270070,
+      "sha256": "f0cfe5f563da2e9b5b089881729081afb3b161fb83473bb63d337b8972f1b192",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/sofas/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 189958,
+      "sha256": "53e3fb4a8dcdd83715dacdaf9ee178a8cc0daa47fcb06eadcac6193006aee66a",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/sofas/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 189866,
+      "sha256": "50118b2d907506063ea62fa1027af706bcb38cad9770bb310ecbcdeef99a05f6",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/sofas/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 121046,
+      "sha256": "75bf3d75bdf75634d3feb2a109fac75042a54e5e72d35cf53e8857ff45741fbd",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/sofas/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 200864,
+      "sha256": "c0f53f07d23006a5114dbac8234c29db918c80288cbd0997a3c1d232c31b00a1",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/tv-consoles/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 151510,
+      "sha256": "6f96695a585262eef93526bb49eaaca54a0e4d9f008d69f1a37966a103dbd568",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/tv-consoles/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 120596,
+      "sha256": "73dcb38d01ca9bc1bb2788f49e712183e2d81e4c3156f5e3ee8cc8c69439fe8c",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/tv-consoles/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 156690,
+      "sha256": "1921bb7fc6f54277d4a002c7eaa62fbaa09c07907b3acffcf8bc3a0f1e56a7cd",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/tv-consoles/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 151900,
+      "sha256": "50543921522c2cc7fd99105db5cd348ce12b2021e1f1583568682ad2c6df3496",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/tv-consoles/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 170952,
+      "sha256": "52b5a9c419d09a0f1fa7219be6beb7b7c70b6af75aaf6bd874cf17c6783c78cf",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-1.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 62502,
+      "sha256": "350383b6799bf605bfba67f5319f8fb7547c3141716b0092af505b849038ef55",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-10.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 49020,
+      "sha256": "9e75690d37349f38ec7e08e8e3d31ed1762eb59d74da9b4df64577ea9668b0e3",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-2.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 48986,
+      "sha256": "e5fba4d07166f6c79f8e66ab9fd6039fc986c981bff99f9c2a3b7c937779a041",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-3.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 99242,
+      "sha256": "358082f2dbc8437b7b394ccfbbf27496f6471439a1c84ea35128153d25105efc",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-4.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 84246,
+      "sha256": "619d2c15190951b5318eea1935b74c3eb6f149924dbeffde4047751025ee865b",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-5.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 59930,
+      "sha256": "2e32a5cad66248f69ea822fecf8d3a1599d99ac064d3febc95fbc8a189eafeac",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-6.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 58990,
+      "sha256": "781544a10e8d092234eb6e2f185cfacb718da23b141ccc0f57f0ceb5b1ca8887",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-7.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 77594,
+      "sha256": "eceb98002aeb403c83c8f15ae73de9d8d322dc700d2f02fb0fc75045fae0909c",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-8.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 89004,
+      "sha256": "8037ed52755a702169d55e7d342be11a77017a15494e07edeefc917b257bbbdd",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/vendors/portrait-9.webp",
+      "width": 900,
+      "height": 900,
+      "bytes": 59164,
+      "sha256": "3f8ea1b5e3358d03651c56072901d984adbf458e0476aa1ba042b8290459c776",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/wardrobes/01.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 169256,
+      "sha256": "fb4c73d89bb8687d5f4126a964344ff9d69749a5c4d40f2068ea775f7ce212fb",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/wardrobes/02.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 137658,
+      "sha256": "a9b686503e938c3c4b87bbea6fe46f62246cd82987b2bf0b4e6a6d98de931db1",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/wardrobes/03.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 104536,
+      "sha256": "38655c0425e64a57e690a68a48e5c84f2e52430dec50a59a883e8ae0dd62ec5d",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/wardrobes/04.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 175896,
+      "sha256": "3d53e0dfa2cfdfd238ece9c7109d8d853a29e62a15cc0a71e49e9a6c67cac9d0",
+      "originalGeneratedScene": true
+    },
+    {
+      "path": "/images/wardrobes/05.webp",
+      "width": 1280,
+      "height": 960,
+      "bytes": 173850,
+      "sha256": "fbdd1ee75b737457c2887de334aa19eafa19422f13c16e18aa9c0169d96659c8",
+      "originalGeneratedScene": true
+    }
+  ]
+}
