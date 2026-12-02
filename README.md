@@ -64,8 +64,10 @@ The repository is configured for a static Next.js deployment. After pushing `mai
 1. Open Vercel → **Add New → Project** and import `nikhilciss/global-interior-concepts`.
 2. Keep **Root Directory** at the repository root (`./`) and **Framework Preset** at **Next.js**.
 3. Use **Node.js 22.x**. The repository pins this with `package.json` and `.nvmrc`.
-4. The checked-in `vercel.json` supplies **Install Command** `npm ci`, **Build Command** `npm run build`, **Output Directory** `out`, and trailing-slash routing.
+4. The checked-in `vercel.json` supplies **Install Command** `npm ci`, **Build Command** `npm run build`, and trailing-slash routing. **Output Directory** is reset to the framework default with `null`; keep the dashboard override disabled. Vercel’s Next.js adapter reads build manifests from `.next/` and detects the static export in `out/`. Do not override the Vercel output directory to `out` while using the Next.js preset.
 5. No environment variables or backend services are required. Select **Deploy**. Later pushes to `main` trigger new production deployments when Git integration is connected.
+
+If a deployment fails with `NEXT_NO_ROUTES_MANIFEST` pointing to `out/routes-manifest.json`, deploy the corrected `vercel.json` from the latest commit. In Vercel → Project Settings → Build and Deployment, keep **Framework Preset: Next.js** and disable the **Output Directory** override. Start a new deployment of the updated commit; if retrying an existing deployment, disable **Use existing Build Cache**. The manifest belongs in `.next/routes-manifest.json`; it should not be copied into `out/`.
 
 All image and font files required by the application are committed under `public/`. Dependencies, compiled output, local environment files, Vercel account linkage and generated QA screenshots are excluded from Git. Vercel builds the static output itself; do not upload `node_modules/`, `.next/` or `out/` to GitHub.
 
